@@ -1,0 +1,43 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+
+/* Responsive Typography */
+h1 { font-size: 24px; }
+p  { font-size: 16px; }
+
+@media (min-width: 600px) {
+  h1 { font-size: 32px; }
+  p  { font-size: 18px; }
+}
+@media (min-width: 992px) {
+  h1 { font-size: 40px; }
+  p  { font-size: 20px; }
+}
+
+/* Boxes Layout */
+.flex-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.flex-boxes .box {
+  background: rgb(175, 33, 33);
+  padding: 40px;
+  flex: 1 1 100%; /* Mobile: stacked */
+  text-align: center;
+}
+@media (min-width: 600px) {
+  .flex-boxes .box { flex: 1 1 45%; } /* Tablet: 2 */
+}
+@media (min-width: 992px) {
+  .flex-boxes .box { flex: 1 1 30%; } /* Desktop: 3 */
+}
+
+.sidebar { background: #406951; padding: 20px; }
+
+footer {
+  background: #0000d2;
+  color: white;
+  text-align: center;
+  padding: 15px;    
+  margin-top: 40px;
+}
